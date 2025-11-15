@@ -1,0 +1,50 @@
+@font-face {
+  font-family: 'TAN Meringue';
+  src: url('/src/assets/fonts/TAN-Meringue.otf') format('otf');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: theme('fontFamily.sans');
+  /* Warm, editorial white canvas */
+  background: #faf8f6;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Subtle scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f3ede5;
+}
+::-webkit-scrollbar-thumb {
+  background: #c2b4a2;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a69179;
+}
